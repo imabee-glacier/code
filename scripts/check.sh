@@ -114,7 +114,7 @@ stage_format() {
 
 stage_typecheck() {
   echo ':: typecheck'
-  bun x tsc --noEmit -p tsconfig.json
+  bun check --no-script -p tsconfig.json
 }
 
 stage_unit() {
